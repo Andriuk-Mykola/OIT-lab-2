@@ -1,0 +1,148 @@
+/* Основні налаштування сторінки */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: url("sky.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #000;
+}
+
+/* Шапка сайту */
+header {
+  background: linear-gradient(white, #cfd3d9, #7f8fa6);
+  padding: 20px 0;
+  text-align: center;
+  border-bottom: 2px solid #888;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  text-shadow: 1px 1px #777;
+}
+
+/* Меню навігації */
+nav {
+  background: linear-gradient(#f8f8f8, #dcdcdc);
+  border-top: 1px solid #999;
+  border-bottom: 1px solid #999;
+  text-align: center;
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #044368;
+  padding: 8px 20px;
+  border-right: 2px dotted #868B8F;
+  font-weight: bold;
+}
+
+nav a:last-child {
+  border-right: none;
+}
+
+nav a:hover {
+  color: #008cba;
+  text-decoration: underline;
+}
+
+/* Основний вміст */
+main {
+  width: 70%;
+  float: left;
+  margin: 30px 0 50px 40px;
+}
+
+/* Заголовки */
+main h2 {
+  text-align: center;
+  color: #023e73;
+  background-color: rgba(255, 255, 255, 0.7);
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.2);
+}
+
+/* Параграфи */
+main p {
+  background: rgba(245, 245, 245, 0.9);
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 15px 0;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+/* Картинки у тексті */
+main p img {
+  float: left;
+  width: 70px;
+  height: 70px;
+  margin: 5px 10px 5px 0;
+  border-radius: 4px;
+  transition: transform 0.3s;
+}
+
+main p img:hover {
+  transform: scale(1.5);
+}
+
+/* Бічне меню */
+aside {
+  float: right;
+  width: 200px;
+  margin: 30px 40px 0 0;
+}
+
+.side-menu {
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid steelblue;
+  border-radius: 5px;
+  padding: 10px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+  list-style: none;
+}
+
+#menu-title {
+  font-weight: bold;
+  text-decoration: underline;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.side-menu li {
+  margin: 5px 0;
+}
+
+.side-menu a {
+  text-decoration: none;
+  color: steelblue;
+}
+
+.side-menu a:hover {
+  color: turquoise;
+  font-weight: bold;
+}
+
+/* Футер */
+footer {
+  clear: both;
+  text-align: center;
+  padding: 15px 0;
+  background: linear-gradient(#6e6e6e, #444);
+  color: #fff;
+  border-top: 2px solid #222;
+}
